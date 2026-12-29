@@ -54,10 +54,10 @@
 		<div class="row">
 			<div class="col-md-3", style="padding-right: 40px">
 				<br>
-				<img class="img-responsive img-rounded " src="media/face_web.png" alt="Photo" style= "max-width: 100%; border:0px solid black"><br>
+				<img class="img-responsive img-rounded " src="media/headshot.png" alt="Photo" style= "max-width: 100%; border:0px solid black"><br>
           <p>
-            <p>eltongmt-at-utexas-dot-edu</p>
-            <a target="_blank" href="media/em_resume_1_26.pdf"><font color="black"><b>CV</b></font></a>&nbsp;&nbsp;
+            <p>eltongmt-at-gmail-dot-com</p>
+            <a target="_blank" href="media/em_robotics_resume_11282026.pdf"><font color="black"><b>CV</b></font></a>&nbsp;&nbsp;
             <a target="_blank" href="https://github.com/eltongmt"><font color="black"><i class="fab fa-github fa-lg"></i></font></a>&nbsp;&nbsp;
           </p>
 			</div>
@@ -70,8 +70,8 @@
             </p>
             
             <p>
-            I completed my honors thesis in the <a href="https://www.la.utexas.edu/users/dil/index.html">Developing Intelligence Lab</a>  under <a href="https://scholar.google.com/citations?user=SA3IoXwAAAAJ&hl=en">Chen Yu</a>, where I am currently a lab technician.
-             My work in the lab has focused on using machine learning and deep learning to model/categorize natural-behavior data.
+            I completed my honors thesis in the <a href="https://www.la.utexas.edu/users/dil/index.html">Developing Intelligence Lab</a>  under <a href="https://liberalarts.utexas.edu/psychology/faculty/cy2856">Chen Yu</a>, where I worked as a lab technician after graduation.
+             My work in the lab focused on using machine learning and deep learning to model/categorize natural-behavior data.
             </p>
 
             </p>
@@ -80,8 +80,12 @@
             </p>
 
             <p>
-            Broadly, I am interested in embodied AI as a way for artificial agents to learn in a 
-            more generalizable/grounded way.
+            My career interest lies in using robotics and AI to make large scale farming sustainable.
+            Our current reliance on pesticides for large-scale farming actively degrades the soil we use, the quality of the food we produce, 
+            and pollutes our water supply. Robotics can allow farmers to continuously monitor crop health by using computer vision and 
+            multispectral cameras. Weeds can be individually detected and targeted by either a small dose of pesticides or a laser removal solution. 
+            The LaserWeeder by Carbon Robotics is a perfect example of the solutions that I hope to work on, which uses on-device object detection 
+            algorithms to identify and remove weeds with lasers.
             </p>
 
 			</div>
@@ -94,7 +98,27 @@
 		<h2 id="Work" style="padding-top: 100px; padding-bottom:30px; margin-top: -80px; text-align: center;">
 			Selected Works 
 		</h2>
-      
+
+    <div class="row">
+        <div class="col-md-3">
+					<div class="video-container" style="overflow: hidden;">
+						<video class="img_responsive" style="border: 0px solid black; margin-top: 0pt; width: 100%; display: block; height: auto;" autoplay muted loop webkit-playsinline playsinline>
+							<source src="media/Drones8.mp4" type="video/mp4">
+						</video>
+					</div>
+				</div>
+				  <div class="col-md-9">
+				  <p class="title-text">Quadcopter Control-Estimation Stack<br></p>
+            <ul class="description-text"> 
+              <li> Implemented a cascaded 3D flight controller (body-rate, roll-pitch, altitude, lateral position, yaw) in C++ using Eigen </li>
+              <li> Added an Extended Kalman filter to estimate attitude data by fusing data from the IMU, Magnetometer, and GPS</li>
+              <li>Tunned the entire controller by first tunning the inner control loops (body-rate, roll-pitch) and then the outer loops (altitude, lateral position, and yaw)</li>
+              <li>Achieved a position error of less than 1 meter across three test trajectories</li>
+
+            </ul>
+			    </div><hr>
+      </div><hr>
+
     <div class="row">
         <div class="col-md-3">
 					<div class="video-container" style="overflow: hidden;">
@@ -112,7 +136,59 @@
               <li>Tuned PI controller gains (kp​ and ki) to minimize error, overshoot, and oscillations for optimal performance.</li>
             </ul>
 			    </div><hr>
-      </div><hr> 
+      </div><hr>
+
+      <div class="row">
+          <div class="col-md-3">
+            <div class="video-container text-center" style="overflow: hidden;">
+              <img class="img-fluid img-rounded ustify-content-center" src="media/ukf-highway-tracked.gif" style="align-items: center; max-height: 200px; object-fit: cover; margin-top: 0pt; border:0px solid black" alt="" >
+            </div>
+          </div>
+              <div class="col-md-9">
+                <p class="title-text">Vehicle Tracking via Lidar-Radar Fusion with a UKF<br></p>
+                  <ul class="description-text"> 
+                    <li>Implemented an Unscented Kalman Filter in C++ to estimate the position of surrounding traffic using Lidar and Radar</li>
+                    <li>Used a Constant Turn Rate and Velocity (CTRV) prediction model along with the respective Lidar and Radar update models</li>
+                    <li>The Unscrented Kalman Filter was used to deal with the non-linearity of the CTRV model</li>
+                    <li>Accurately tracked the position of three vehicles to within less than a Root Mean Squared Error of 1 for the duration of the simulation</li>
+                  </ul>
+              </div><hr>
+      </div><hr>
+
+        <div class="row">
+        <div class="col-md-3">
+          <div class="video-container text-center" style="overflow: hidden;">
+            <img class="img-fluid img-rounded ustify-content-center" src="media/mqtt.png" style="align-items: center; max-height: 200px; object-fit: cover; margin-top: 0pt; border:0px solid black" alt="" >
+          </div>
+        </div>
+            <div class="col-md-9">
+              <p class="title-text">Automatic Irrigation using MQTT and ESP32s</p>
+              <ul class="description-text"> 
+                <li>Used MQTT to deliver irrigation instructions to a ESP32 controlled solenoid valve connected to a drip irrigation network</li>
+                <li>Another ESP32 was fitted with a Capcitive Moisture Sensor and sent moisture data back to the broker</li>
+                <li>A Raspberry Pi was used to host the MQTT broker along with passing the ESP32's moisutre data to the ESP32 connected to the solenoid valve</li>
+                <li>Deep Sleep mode was used in both ESP32's to increase battery life</li>
+              </ul>
+            </div><hr>
+        </div><hr>
+      
+
+      <div class="row">
+          <div class="col-md-3">
+            <div class="video-container text-center" style="overflow: hidden;">
+              <img class="img-fluid img-rounded ustify-content-center" src="media/ObstacleDetectionFPS.gif" style="align-items: center; max-height: 200px; object-fit: cover; margin-top: 0pt; border:0px solid black" alt="" >
+            </div>
+          </div>
+              <div class="col-md-9">
+                <p class="title-text">Lidar Obstacle Detection<br></p>
+                  <ul class="description-text"> 
+                    <li>Processed real world vehicle Point Cloud Data (PCD) to detect surronding vehicles using PCL in C++</li>
+                    <li>Downwampled the PCD and used the RANSAC algorithm to fit a plane through the PCD to segment the ground plane from the rest of the PCD</li>
+                    <li>Populated KD-tree using the PCD and then used Eucledian Clustering to find n clusters, there's clusters should represent obstacles</li>
+                    <li>For each cluster a bounding box was created by finding the points with the minimun and maximum location bounds</li>
+                  </ul>
+              </div><hr>
+      </div><hr>
 
     <a target="_blank" href = https://github.com/eltongmt/nao_play>
       <div class="row">
@@ -132,25 +208,6 @@
 			    </div><hr>
       </div><hr>
     </a>
-
-
-      <div class="row">
-        <div class="col-md-3">
-					<div class="video-container" style="overflow: hidden;">
-						<video class="img_responsive" style="border: 0px solid black; margin-top: 0pt; width: 100%; display: block; height: auto;" autoplay muted loop webkit-playsinline playsinline>
-							<source src="media/growingTree.mp4" type="video/mp4">
-						</video>
-					</div>
-				</div>
-				<div class="col-md-9">
-				<p class="title-text">Rapidly Expanding Random Tree for Path Planning <br></p>
-                <ul class="description-text"> 
-                    <li>Wrote to code to use RRT to find a path from a list of obstacles (circles), a starting position, and a goal location.</li>
-                    <li>The code consists of a custom implementation of the RRT algorithm using a graph class and NumpPy.</li>
-                    <li>Each functionality of the algorith such as random sampling was tested using unittest.</li>
-                </ul>
-			  </div><hr>
-      </div><hr>
 
     <a target="_blank" href="https://github.com/chenyulab/multi-lib">
       <div class="row">
